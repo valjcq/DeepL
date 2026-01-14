@@ -1,0 +1,25 @@
+embeddings {
+  tensor_name: "Movie_embeddings:04454"
+  metadata_path: "04454/Movie_embeddings/metadata.tsv"
+  tensor_path: "04454/Movie_embeddings/tensors.tsv"
+}
+embeddings {
+  tensor_name: "Movie_embeddings:08908"
+  metadata_path: "08908/Movie_embeddings/metadata.tsv"
+  tensor_path: "08908/Movie_embeddings/tensors.tsv"
+}
+embeddings {
+  tensor_name: "Movie_embeddings:13362"
+  metadata_path: "13362/Movie_embeddings/metadata.tsv"
+  tensor_path: "13362/Movie_embeddings/tensors.tsv"
+}
+embeddings {
+  tensor_name: "Movie_embeddings:17816"
+  metadata_path: "17816/Movie_embeddings/metadata.tsv"
+  tensor_path: "17816/Movie_embeddings/tensors.tsv"
+}
+embeddings {
+  tensor_name: "Movie_embeddings:22270"
+  metadata_path: "22270/Movie_embeddings/metadata.tsv"
+  tensor_path: "22270/Movie_embeddings/tensors.tsv"
+}
